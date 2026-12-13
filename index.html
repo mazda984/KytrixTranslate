@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="tr" w-tid="1">
+<head w-tid="3">
+  
+
+<link rel="stylesheet" href="https://api.websim.com/fonts.css?v=0bf1e96055bac5f4be058ca5543929ef3937e694">
+<style class="websim-injected websim-ios-mobile-fix">
+/* iOS zoom prevention and overscroll behavior - injected by WebSim */
+html, body {
+  touch-action: pan-x pan-y;
+  -webkit-text-size-adjust: 100%;
+  overscroll-behavior: none;
+  overscroll-behavior-y: none;
+}
+input, textarea, select {
+  font-size: max(1rem, 16px) !important;
+}
+</style>
+<script class="websim-injected">__WEBSIM_DATA__={"home":false,"hostOrigin":"https://websim.com","apiOrigin":"https://api.websim.com","isTopLevelFrame":false,"project_id":"06r15xcdor2fvdjtj7bv","preview":true,"activityCaptureMode":"on","route":{"type":"project","id":"06r15xcdor2fvdjtj7bv"},"baseUrl":"https://websim.com/p/06r15xcdor2fvdjtj7bv"}</script>
+<script class="websim-injected" src="https://api.websim.com/dist/index.js?v=0bf1e96055bac5f4be058ca5543929ef3937e694"></script>
+<meta charset="utf-8" w-tid="5"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1" w-tid="7"/>
+  <meta name="theme-color" content="#080d1b" w-tid="9"/>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" w-tid="11"/>
+  <title w-tid="13">Kytrix Translate</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" w-tid="15"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin w-tid="17"/>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" w-tid="19"/>
+  <link rel="stylesheet" href="style.css" w-tid="21"/>
+  <script type="module" src="app.js" w-tid="23"></script>
+</head>
+<body w-tid="25">
+  <main class="shell" w-tid="27">
+    <header class="topbar" w-tid="29">
+      <a class="brand" href="/" aria-label="Kytrix Translate ana sayfa" w-tid="31">
+        <span class="brand-mark" aria-hidden="true" w-tid="33"><span w-tid="35"></span><span w-tid="37"></span><span w-tid="39"></span></span>
+        <span w-tid="41">Kytrix <b w-tid="43">Translate</b></span>
+      </a>
+      <div class="status" w-tid="45"><span class="status-dot" w-tid="47"></span> Çeviri servisi</div>
+    </header>
+
+    <section class="translator" aria-label="Çeviri aracı" w-tid="49">
+      <div class="language-bar" w-tid="51">
+        <label class="language-select" w-tid="53"><span class="sr-only" w-tid="55">Kaynak dil</span>
+          <select id="sourceLang" aria-label="Kaynak dil" w-tid="57">
+            <option value="Otomatik algıla" w-tid="59">Otomatik algıla</option>
+            <option value="Türkçe" w-tid="61">Türkçe</option><option value="İngilizce" w-tid="63">İngilizce</option>
+            <option value="İspanyolca" w-tid="65">İspanyolca</option><option value="Fransızca" w-tid="67">Fransızca</option>
+            <option value="Almanca" w-tid="69">Almanca</option><option value="İtalyanca" w-tid="71">İtalyanca</option>
+            <option value="Japonca" w-tid="73">Japonca</option><option value="Korece" w-tid="75">Korece</option>
+            <option value="Arapça" w-tid="77">Arapça</option><option value="Rusça" w-tid="79">Rusça</option>
+            <option value="Portekizce" w-tid="81">Portekizce</option><option value="Çince (Basitleştirilmiş)" w-tid="83">Çince (Basitleştirilmiş)</option>
+            <option value="Felemenkçe" w-tid="85">Felemenkçe</option><option value="Lehçe" w-tid="87">Lehçe</option>
+            <option value="Yunanca" w-tid="89">Yunanca</option><option value="Hintçe" w-tid="91">Hintçe</option>
+            <option value="Urduca" w-tid="93">Urduca</option><option value="Tayca" w-tid="95">Tayca</option>
+            <option value="Vietnamca" w-tid="97">Vietnamca</option><option value="Endonezce" w-tid="99">Endonezce</option>
+            <option value="Malayca" w-tid="101">Malayca</option><option value="İbranice" w-tid="103">İbranice</option>
+            <option value="Ukraynaca" w-tid="105">Ukraynaca</option><option value="İsveççe" w-tid="107">İsveççe</option>
+            <option value="Norveççe" w-tid="109">Norveççe</option><option value="Danca" w-tid="111">Danca</option>
+            <option value="Bengalce" w-tid="113">Bengalce</option><option value="Fince" w-tid="115">Fince</option>
+            <option value="Çekçe" w-tid="117">Çekçe</option><option value="Macarca" w-tid="119">Macarca</option>
+            <option value="Romence" w-tid="121">Romence</option><option value="Slovakça" w-tid="123">Slovakça</option>
+          </select>
+        </label>
+        <button class="swap-btn" id="swapBtn" type="button" aria-label="Dilleri değiştir" title="Dilleri değiştir" w-tid="125"><svg viewbox="0 0 24 24" aria-hidden="true" w-tid="127"><path d="M7 7h13m0 0-3-3m3 3-3 3M17 17H4m0 0 3-3m-3 3 3 3" w-tid="129"/></svg></button>
+        <label class="language-select target" w-tid="131"><span class="sr-only" w-tid="133">Hedef dil</span>
+          <select id="targetLang" aria-label="Hedef dil" w-tid="135">
+            <option value="Türkçe" w-tid="137">Türkçe</option><option value="İngilizce" w-tid="139">İngilizce</option>
+            <option value="İspanyolca" w-tid="141">İspanyolca</option><option value="Fransızca" w-tid="143">Fransızca</option>
+            <option value="Almanca" w-tid="145">Almanca</option><option value="İtalyanca" w-tid="147">İtalyanca</option>
+            <option value="Japonca" w-tid="149">Japonca</option><option value="Korece" w-tid="151">Korece</option>
+            <option value="Arapça" w-tid="153">Arapça</option><option value="Rusça" w-tid="155">Rusça</option>
+            <option value="Portekizce" w-tid="157">Portekizce</option><option value="Çince (Basitleştirilmiş)" w-tid="159">Çince (Basitleştirilmiş)</option>
+            <option value="Felemenkçe" w-tid="161">Felemenkçe</option><option value="Lehçe" w-tid="163">Lehçe</option>
+            <option value="Yunanca" w-tid="165">Yunanca</option><option value="Hintçe" w-tid="167">Hintçe</option>
+            <option value="Urduca" w-tid="169">Urduca</option><option value="Tayca" w-tid="171">Tayca</option>
+            <option value="Vietnamca" w-tid="173">Vietnamca</option><option value="Endonezce" w-tid="175">Endonezce</option>
+            <option value="Malayca" w-tid="177">Malayca</option><option value="İbranice" w-tid="179">İbranice</option>
+            <option value="Ukraynaca" w-tid="181">Ukraynaca</option><option value="İsveççe" w-tid="183">İsveççe</option>
+            <option value="Norveççe" w-tid="185">Norveççe</option><option value="Danca" w-tid="187">Danca</option>
+            <option value="Bengalce" w-tid="189">Bengalce</option><option value="Fince" w-tid="191">Fince</option>
+            <option value="Çekçe" w-tid="193">Çekçe</option><option value="Macarca" w-tid="195">Macarca</option>
+            <option value="Romence" w-tid="197">Romence</option><option value="Slovakça" w-tid="199">Slovakça</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="text-panels" w-tid="201">
+        <section class="text-panel source-panel" w-tid="203">
+          <div class="panel-top" w-tid="205"><span w-tid="207">METİN</span><button id="clearBtn" class="text-action" type="button" aria-label="Metni temizle" w-tid="209">Temizle</button></div>
+          <textarea id="sourceText" maxlength="5000" placeholder="Çevirmek istediğin metni yaz veya yapıştır…" spellcheck="true" w-tid="211"></textarea>
+          <div class="panel-bottom" w-tid="213"><span id="charCount" w-tid="215">0 / 5.000</span><span class="hint" w-tid="217">⌘ / Ctrl + Enter</span></div>
+        </section>
+        <section class="text-panel result-panel" aria-live="polite" w-tid="219">
+          <div class="panel-top" w-tid="221"><span w-tid="223">ÇEVİRİ</span><button id="copyBtn" class="text-action copy-action" type="button" aria-label="Çeviriyi kopyala" disabled w-tid="225"><svg viewbox="0 0 24 24" aria-hidden="true" w-tid="227"><rect x="8" y="8" width="12" height="12" rx="2" w-tid="229"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3" w-tid="231"/></svg><span w-tid="233">Kopyala</span></button></div>
+          <div id="resultText" class="result-text placeholder" w-tid="235">Çevirin burada görünecek</div>
+          <div class="panel-bottom" w-tid="237"><span id="resultMeta" w-tid="239">—</span><span id="copyFeedback" role="status" w-tid="241"></span></div>
+        </section>
+      </div>
+
+      <div class="action-row" w-tid="243"><p id="errorMessage" class="error-message" role="alert" w-tid="245"></p><button id="translateBtn" class="translate-btn" type="button" w-tid="247"><span w-tid="249">Çevir</span><svg viewbox="0 0 24 24" aria-hidden="true" w-tid="251"><path d="M5 12h14m-6-6 6 6-6 6" w-tid="253"/></svg></button></div>
+    </section>
+    <footer class="footnote" w-tid="255"><span class="sparkle" w-tid="257">✳</span> Çok dilli çeviri</footer>
+  </main>
+</body>
+</html>
